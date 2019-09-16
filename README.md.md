@@ -1,7 +1,7 @@
 ##  Creating Your First Custom AEM Component Using React
 
 ### Example:
-![Custom React Component in AEM by Suraj Kamdi](https://drive.google.com/file/d/1Kd_UGKEbEBzHDyJkJj1TqRVM6-Tt_Hs6/preview)
+![Custom React Component in AEM by Suraj Kamdi](https://drive.google.com/uc?export=view&id=1Kd_UGKEbEBzHDyJkJj1TqRVM6-Tt_Hs6)
 
 ### AEM + project template
 
